@@ -1,0 +1,3 @@
+Python (stats & figures): conda env daily (Python 3.11, pandas, numpy, scipy, scikit-learn, statsmodels, matplotlib, openpyxl)
+Python (TabPFN v2 offline challenger): conda env clinical_ml (tabpfn 2.2.1, torch 2.16.0, shap 0.51.0, lightgbm 4.7.0, xgboost 3.2.0, catboost 1.2.10)
+R cross-check: Rscript 4.x

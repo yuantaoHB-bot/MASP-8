@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "MASP-8, a Plasma MASP1-Based Score for MASLD Liver Stiffness Triage: Prospective Three-Center Derivation and Validation"
+message: "If you use this code or calculator, please cite our manuscript."
+type: software
+authors:
+  - family-names: Li
+    given-names: Yu
+  - family-names: Shen
+    given-names: Jun-Song
+  - family-names: Kang
+    given-names: Liu-Min
+  - family-names: Yao
+    given-names: Can
+  - family-names: Ma
+    given-names: Xiang
+  - family-names: Xu
+    given-names: Xin-Xin
+  - family-names: Chen
+    given-names: Ying
+  - family-names: Yuan
+    given-names: Tao
+    orcid: https://orcid.org/0009-0005-6029-6530
+  - family-names: Chen
+    given-names: Wei
+    orcid: https://orcid.org/0000-0001-6502-8213
+license: MIT
